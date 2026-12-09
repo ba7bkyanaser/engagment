@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4d1524">
+  <title>Mohamed &amp; Shrook — A Beautiful Beginning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="lace lace-left" aria-hidden="true"></div>
+  <div class="lace lace-right" aria-hidden="true"></div>
+  <div class="botanical-frame" aria-hidden="true">
+    <div class="velvet-curtain velvet-curtain-left"></div>
+    <div class="velvet-curtain velvet-curtain-right"></div>
+    <div class="rose-garland rose-garland-left"><span class="rose-bloom"></span><span class="rose-bloom"></span><span class="rose-bloom"></span><span class="rose-bloom"></span><span class="rose-bloom"></span><span class="rose-bloom"></span></div>
+    <div class="rose-garland rose-garland-right"><span class="rose-bloom"></span><span class="rose-bloom"></span><span class="rose-bloom"></span><span class="rose-bloom"></span><span class="rose-bloom"></span><span class="rose-bloom"></span></div>
+  </div>
+
+  <div class="envelope-screen" id="envelopeScreen" role="dialog" aria-modal="true" aria-labelledby="envelopeTitle">
+    <div class="envelope-aura"></div>
+    <div class="opening-bloom" aria-hidden="true"><span>✿</span><span>❀</span><span>✽</span><span>❋</span><span>✦</span><span>❈</span><span>✿</span><span>❀</span><span>✽</span><span>❋</span><span>✦</span><span>❈</span></div>
+    <div class="envelope-wrap">
+      <p class="eyebrow light">A little note for you</p>
+      <h1 id="envelopeTitle">A Special Invitation<br><span>For You</span></h1>
+      <button class="envelope" id="openInvitation" type="button" aria-label="Open invitation">
+        <span class="envelope-paper"></span>
+        <span class="envelope-flap"></span>
+        <span class="wax-seal"><i class="fa-solid fa-heart"></i></span>
+      </button>
+      <p class="tap-hint"><i class="fa-regular fa-hand-pointer"></i> Tap to open</p>
+      <div class="intro-doves" aria-hidden="true"><span>🕊</span><span>🕊</span></div>
+    </div>
+  </div>
+
+  <main id="invitation" class="invitation-shell" aria-hidden="true">
+    <div class="petals" aria-hidden="true"></div>
+
+    <section class="hero section-pad" id="home">
+      <div class="hero-ornament ornament-top" aria-hidden="true"><span></span><i>◆</i><span></span></div>
+      <div class="hero-flower flower-one" aria-hidden="true">✿</div>
+      <div class="hero-flower flower-two" aria-hidden="true">✽</div>
+      <div class="dove dove-one" aria-hidden="true">🕊</div>
+      <div class="dove dove-two" aria-hidden="true">🕊</div>
+      <div class="container hero-content text-center">
+        <p class="eyebrow" data-aos="fade-up">Together with their families</p>
+        <p class="hero-copy" data-aos="fade-up" data-aos-delay="100">We would love to invite you<br>to celebrate the beginning of our forever.</p>
+        <div class="names" data-aos="zoom-in" data-aos-delay="200">
+          <span>Mohamed Rashwan</span>
+          <b>&amp;</b>
+          <span>Shrook Elamrawy</span>
+        </div>
+        <div class="hero-ornament" aria-hidden="true"><span></span><i>◆</i><span></span></div>
+        <p class="date-stamp" data-aos="fade-up" data-aos-delay="300"><span>10</span> <small>March</small> <span>2027</span></p>
+        <a href="#details" class="scroll-cue" aria-label="Scroll to invitation details"><span></span> discover the details</a>
+      </div>
+    </section>
+
+    <section class="section-pad details-section" id="details">
+      <div class="container">
+        <div class="section-heading" data-aos="fade-up"><p class="eyebrow">The moment is almost here</p><h2>Count down with us</h2><div class="heading-rule"><i>✦</i></div></div>
+        <div class="countdown-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="countdown-intro"><span>Until our beautiful beginning</span><i class="fa-regular fa-clock"></i></div>
+          <div class="countdown-grid" id="countdown" aria-live="polite">
+            <div><strong data-unit="days">—</strong><span>Days</span></div><em>:</em>
+            <div><strong data-unit="hours">—</strong><span>Hours</span></div><em>:</em>
+            <div><strong data-unit="minutes">—</strong><span>Minutes</span></div><em>:</em>
+            <div><strong data-unit="seconds">—</strong><span>Seconds</span></div>
+          </div>
+          <p class="countdown-note" id="countdownNote">Until Wednesday, 10 March 2027</p>
+        </div>
+
+        <div class="row g-5 align-items-center location-row" id="location">
+          <div class="col-lg-5" data-aos="fade-right">
+            <p class="eyebrow">Find your way to us</p><h2>Location</h2>
+            <p class="body-copy">We cannot wait to celebrate this special milestone surrounded by the people we love.</p>
+            <div class="venue-card"><i class="fa-solid fa-location-dot"></i><div><strong>Our celebration</strong><span>  View · around  </span></div></div>
+            <a class="btn-wine" href="https://maps.app.goo.gl/7y3ZhTDrdyV4dren7" target="_blank" rel="noopener">Open in Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <div class="map-card" aria-label="Decorative map preview for the venue">
+              <div class="map-top"><span><i class="fa-solid fa-location-dot"></i> </span><small></small></div>
+              <div class="map-art"><span class="road road-a"></span><span class="road road-b"></span><span class="road road-c"></span><span class="route"></span><span class="map-pin"><i class="fa-solid fa-heart"></i></span><span class="map-label label-a">Street 49</span><span class="map-label label-b">Port Saeed Rd</span><span class="map-label label-c">Sea View</span></div>
+              <div class="map-bottom"><i class="fa-solid fa-compass"></i><span>Open the map to view directions</span><i class="fa-solid fa-location-arrow"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading" data-aos="fade-up"><p class="eyebrow">Little moments, forever kept</p><h2>A glimpse of our story</h2><div class="heading-rule"><i>✦</i></div></div>
+        <div class="gallery-grid" data-aos="fade-up" data-aos-delay="100">
+          <button class="gallery-item tall" type="button" data-lightbox-src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-lightbox-alt="A couple walking together"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="A couple walking together" loading="lazy"><span>forever starts here</span></button>
+          <button class="gallery-item" type="button" data-lightbox-src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" data-lightbox-alt="Engagement ring detail"><img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Engagement ring detail" loading="lazy"><span>the little details</span></button>
+          <button class="gallery-item" type="button" data-lightbox-src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" data-lightbox-alt="Hands held together"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Hands held together" loading="lazy"><span>hand in hand</span></button>
+          <button class="gallery-item wide" type="button" data-lightbox-src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-lightbox-alt="Couple sharing a romantic moment"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Couple sharing a romantic moment" loading="lazy"><span>our kind of magic</span></button>
+         
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad dress-section" id="dress-code">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5" data-aos="fade-right"><div class="fabric-art"><span class="fabric-flower">✿</span><span class="fabric-ribbon"></span><p>dress<br><em>with love</em></p></div></div>
+          <div class="col-lg-7" data-aos="fade-left"><p class="eyebrow">A palette for the evening</p><h2>Dress code</h2><p class="body-copy">We would love to see you in your most beautiful colors.</p><h3>Colors to avoid</h3><div class="avoid-row"><span><i></i>Beige</span><span><i></i>White</span><span><i></i>Gray</span></div><h3 class="allowed-title">Colors we love</h3><div class="swatches"><span style="--swatch:#681c2d">Burgundy</span><span style="--swatch:#c98d91">Dusty Rose</span><span style="--swatch:#7f9272">Sage Green</span><span style="--swatch:#283b59">Navy Blue</span><span style="--swatch:#226052">Emerald Green</span><span style="--swatch:#a796bd">Lavender</span></div><p class="fine-print"><i class="fa-regular fa-heart"></i> Please avoid wearing white, beige, or gray. Thank you for respecting our special day.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad rsvp-section" id="rsvp">
+      <div class="container"><div class="rsvp-card" data-aos="zoom-in"><div class="rsvp-flower flower-left">✽</div><div class="rsvp-flower flower-right">✿</div><p class="eyebrow">Your place is waiting</p><h2>Confirm your attendance</h2><p class="rsvp-lead">Your presence would make our happiness complete.<br><em>A beautiful beginning to forever.</em></p><form id="rsvpForm" novalidate><div class="row g-3"><div class="col-md-6"><label for="guestName">Full name</label><input id="guestName" name="guest_name" type="text" autocomplete="name" placeholder="Your name" required></div><div class="col-md-6"><label for="guestEmail">Email address</label><input id="guestEmail" name="guest_email" type="email" autocomplete="email" placeholder="you@example.com" required></div><div class="col-12"><label for="guestMessage">Your message <span>(optional)</span></label><textarea id="guestMessage" name="message" rows="4" placeholder="Leave a little note for the couple..."></textarea></div></div><button class="btn-wine submit-btn" type="submit">Send your confirmation <i class="fa-regular fa-paper-plane"></i></button><p class="form-status" id="formStatus" role="status"></p></form></div></div></div>
+    </section>
+
+    <footer class="footer section-pad"><div class="container text-center"><div class="footer-ornament">✦</div><p class="eyebrow">With love</p><p class="footer-names">Mohamed <span>&amp;</span> Shrook</p><p class="footer-copy">Thank you for being part of our story.</p><p class="footer-date">10 · 03 · 2027</p></div></footer>
+  </main>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Play background music" aria-pressed="false"><i class="fa-solid fa-music"></i><span class="music-bars"><b></b><b></b><b></b></span></button>
+  <audio id="backgroundMusic" src="music/background.mp3" loop preload="metadata"></audio>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true"><button class="lightbox-close" type="button" aria-label="Close image preview"><i class="fa-solid fa-xmark"></i></button><img id="lightboxImage" alt=""></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
